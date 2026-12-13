@@ -19,7 +19,9 @@
 
 ## What this is
 
-This is the companion lab for the **Agentic AI Workshop for oil and gas** (December 2026). It is one HTML file. Open it in any browser and it works: no install, no server, no account.
+This is the companion lab for the lecture **Agentic AI for the Oil and Gas Industry**, given at the **Petroleum University of Technology (PUT)** on **12 December 2026**. The lab is one HTML file: open it in any browser and it works, with no install, server or account.
+
+**Lecture slides (PDF, 82 slides):** [Agentic-AI-Oil-Gas-Lecture-Slides-2026-12-12.pdf](docs/Agentic-AI-Oil-Gas-Lecture-Slides-2026-12-12.pdf)
 
 It teaches in four levels, and each level builds on the one before:
 
@@ -75,6 +77,7 @@ Or use the live page: **https://matinshahin.github.io/agentic-ai-workshop/**
 agentic-ai-workshop/
 ├── index.html                              the whole lab (self-contained, works offline)
 ├── docs/
+│   ├── Agentic-AI-Oil-Gas-Lecture-Slides-2026-12-12.pdf  lecture slides
 │   ├── Norne_E-1H_monthly_rates.xlsx       sample data for the decline-curve app
 │   └── Daily_Drilling_Report_Agent_n8n.json  n8n workflow from the workshop demo
 └── assets/                                 images for this README
