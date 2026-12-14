@@ -13,7 +13,7 @@
 
 </div>
 
-<p align="center"><img src="assets/hero.png" alt="Agentic AI Workshop lab, home screen" width="92%"></p>
+<p align="center"><img src="assets/hero.jpg" alt="Agentic AI Workshop lab, home screen" width="92%"></p>
 
 ---
 
@@ -42,7 +42,7 @@ It teaches in four levels, and each level builds on the one before:
 ### Playground: prompt → code → working app
 Each tab shows the prompt given to the AI, the code it wrote, and the app that code runs. Nothing runs until you press **Run**.
 
-<p align="center"><img src="assets/playground-mcp.png" alt="Playground: Norne field-development agent" width="88%"></p>
+<p align="center"><img src="assets/playground-mcp.jpg" alt="Playground: Norne field-development agent" width="88%"></p>
 
 | # | App | What it does |
 |---|---|---|
@@ -59,7 +59,7 @@ Each tab shows the prompt given to the AI, the code it wrote, and the app that c
 - **Present mode** for teaching from a projector, plus **light and dark** themes.
 - **Full Persian mode**, right-to-left, with Persian digits and petroleum terms translated.
 
-<p align="center"><img src="assets/lab-exercise.png" alt="An advanced exercise: production-surveillance agent system prompt" width="88%"></p>
+<p align="center"><img src="assets/lab-exercise.jpg" alt="An advanced exercise: production-surveillance agent system prompt" width="88%"></p>
 
 ## Quick start
 
